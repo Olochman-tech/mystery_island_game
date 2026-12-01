@@ -35,16 +35,30 @@ python3 main.py
 
 ```bash
 python3 -m unittest discover -s tests -v
-```
 
-## Project structure
+## Project Structure
 
 ```text
-mystery_island_submission/
+mystery_island/
 ├── game.py
 ├── main.py
 ├── README.md
-├── .gitignore
 └── tests/
     └── test_game.py
 ```
+
+## Technologies Used
+
+- Python 3.10+
+- Python standard library
+- `unittest` for automated testing
+
+## Author
+
+**Abu Oloche Samuel**
+
+GitHub: https://github.com/Olochman-tech
+
+## Project Purpose
+
+This project demonstrates practical experience with Python programming, game state management, conditional logic, inventory management, input validation, and automated testing.
